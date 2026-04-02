@@ -81,7 +81,7 @@ export default function Vision() {
               margin: 0,
             }}
           >
-            Our Technology Partners
+            {t.partnersLabel}
           </p>
 
           {/* Active partner */}

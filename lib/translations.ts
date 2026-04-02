@@ -92,6 +92,7 @@ export const translations = {
     statsBtn: 'Check Out Latest Story',
 
     // Vision
+    partnersLabel: 'Our Technology Partners',
     visionTitle: 'Cubic Vore',
     visionHighlight: 'Vision',
     visionText:
@@ -130,6 +131,8 @@ export const translations = {
     // Careers
     careersTitle: 'Join Our',
     careersHighlight: 'Team',
+    careersBlurb: 'We are always looking for talented individuals to join the Cubic Vore family. Be part of a team that builds the future of enterprise software in the region.',
+    viewAllOpenings: 'View All Openings',
     jobsList: [
       {
         title: 'Senior Software Engineer',
@@ -256,6 +259,7 @@ export const translations = {
     statsLabel: 'مشروع مكتمل',
     statsBtn: 'تصفح أحدث القصص',
 
+    partnersLabel: 'شركاؤنا التقنيون',
     visionTitle: 'رؤية',
     visionHighlight: 'كيوبيك فور',
     visionText:
@@ -292,6 +296,8 @@ export const translations = {
 
     careersTitle: 'انضم إلى',
     careersHighlight: 'فريقنا',
+    careersBlurb: 'نبحث دائماً عن أفراد موهوبين للانضمام إلى عائلة كيوبيك فور. كن جزءاً من فريق يبني مستقبل برمجيات المؤسسات في المنطقة.',
+    viewAllOpenings: 'عرض جميع الوظائف',
     jobsList: [
       {
         title: 'مهندس برمجيات أول',

@@ -466,3 +466,51 @@ blockquote.cv-quote {
   right: auto;
   left: 24px;
 }
+
+/* Nav */
+[dir='rtl'] .nav-dropdown {
+  left: auto;
+  right: 0;
+  text-align: right;
+}
+
+/* Flip horizontal flex rows in RTL */
+[dir='rtl'] .news-card {
+  flex-direction: row-reverse;
+}
+
+[dir='rtl'] .news-date {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Classic title underline aligns right in RTL */
+[dir='rtl'] .classic-title {
+  text-align: right;
+}
+
+/* Big title stays centered */
+[dir='rtl'] .big-title {
+  text-align: center;
+}
+
+/* Job card flex row reversal */
+[dir='rtl'] .job-card > div {
+  flex-direction: row-reverse;
+}
+
+/* Footer text alignment */
+[dir='rtl'] footer h4,
+[dir='rtl'] footer p {
+  text-align: right;
+}
+
+/* Hero text alignment */
+[dir='rtl'] .hero-slide {
+  text-align: right;
+}
+
+/* Arabic font stack — fallback to system Arabic if Open Sans lacks glyph */
+[dir='rtl'] body {
+  font-family: 'Open Sans', 'Segoe UI', Tahoma, Arial, sans-serif;
+}

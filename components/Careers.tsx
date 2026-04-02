@@ -29,11 +29,10 @@ export default function Careers() {
               </span>
             </div>
             <p style={{ fontSize: '13px', lineHeight: 1.8, color: 'var(--cv-text)' }}>
-              We are always looking for talented individuals to join the Cubic Vore family.
-              Be part of a team that builds the future of enterprise software in the region.
+              {t.careersBlurb}
             </p>
             <a href="#" className="btn-outline" style={{ marginTop: '8px' }}>
-              View All Openings
+              {t.viewAllOpenings}
             </a>
           </div>
 
